@@ -1,0 +1,161 @@
+/* General Styles */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    background-color: #f4f7f9;
+    color: #333;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Header */
+header {
+    background-color: #fff;
+    padding: 20px;
+    border-bottom: 1px solid #ddd;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2em;
+    color: #007bff;
+}
+
+/* Main Content */
+main {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+.input-container, .output-container {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    margin-bottom: 20px;
+}
+
+.input-container {
+    width: 100%;
+}
+
+.output-container {
+    width: 100%;
+    text-align: center;
+}
+
+/* Input Styles */
+#image-input {
+    display: none;
+}
+
+.file-label {
+    display: inline-block;
+    padding: 12px 20px;
+    background-color: #007bff;
+    color: #fff;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.file-label:hover {
+    background-color: #0056b3;
+}
+
+.button-container {
+    margin-top: 20px;
+}
+
+#merge-horizontal-btn, #merge-vertical-btn {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    margin-right: 10px;
+}
+
+#merge-horizontal-btn {
+    background-color: #28a745;
+    color: #fff;
+}
+
+#merge-horizontal-btn:hover {
+    background-color: #218838;
+}
+
+#merge-vertical-btn {
+    background-color: #dc3545;
+    color: #fff;
+}
+
+#merge-vertical-btn:hover {
+    background-color: #c82333;
+}
+
+/* File List */
+#file-list-container {
+    margin-top: 20px;
+}
+
+#file-list {
+    list-style-type: none;
+    padding: 0;
+    margin-top: 10px;
+}
+
+#file-list li {
+    padding: 10px;
+    background-color: #f8f9fa;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    margin-bottom: 5px;
+}
+
+/* Output Styles */
+#output-canvas {
+    max-width: 100%;
+    height: auto;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    margin-top: 20px;
+}
+
+#download-link {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 20px;
+    background-color: #007bff;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+#download-link:hover {
+    background-color: #0056b3;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    margin-top: 20px;
+    background-color: #fff;
+    border-top: 1px solid #ddd;
+}
+
+/* Responsive Design */
+@media (min-width: 768px) {
+    .input-container, .output-container {
+        width: 48%;
+    }
+}
