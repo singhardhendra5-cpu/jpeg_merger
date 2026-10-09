@@ -3,28 +3,31 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#007bff">
+    <meta name="description" content="Merge JPEG images horizontally or vertically. Images are processed on your device.">
     <title>JPEG Merger</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="./manifest.json">
+    <link rel="icon" href="./icons/icon-192.png" type="image/png">
+    <link rel="apple-touch-icon" href="./icons/icon-192.png">
+    <link rel="stylesheet" href="./style.css">
 </head>
 <body>
     <header>
         <h1>JPEG Merger</h1>
     </header>
-
     <div class="container">
         <main>
             <div class="input-container">
                 <label for="image-input" class="file-label">Choose Images</label>
-                <input type="file" id="image-input" accept="image/jpeg" multiple>
-                
+                <input type="file" id="image-input" accept="image/jpeg,.jpg,.jpeg" multiple>
+
                 <div id="file-list-container">
                     <h3>Selected Files:</h3>
                     <ul id="file-list"></ul>
                 </div>
-
                 <div class="button-container">
-                    <button id="merge-horizontal-btn">Merge Horizontally</button>
-                    <button id="merge-vertical-btn">Merge Vertically</button>
+                    <button id="merge-horizontal-btn" type="button">Merge Horizontally</button>
+                    <button id="merge-vertical-btn" type="button">Merge Vertically</button>
                 </div>
             </div>
 
@@ -34,11 +37,21 @@
             </div>
         </main>
     </div>
-
     <footer>
         <p>&copy; 2025 JPEG Merger</p>
     </footer>
 
-    <script src="script.js"></script>
+    <script src="./script.js" defer></script>
+    <script>
+      // A service worker is required for reliable offline support and helps Chrome
+      // recognize this site as an installable Progressive Web App.
+      if ("serviceWorker" in navigator && location.protocol === "https:") {
+        window.addEventListener("load", () => {
+          navigator.serviceWorker.register("./sw.js").catch(error => {
+            console.error("Service worker registration failed:", error);
+          });
+        });
+      }
+    </script>
 </body>
 </html>
